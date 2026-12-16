@@ -1,123 +1,483 @@
 {
   "time_range": {
-    "start": "2026-12-15T23:53:39.443058770-05:00",
-    "end": "2026-12-16T11:53:39.443058770-05:00"
+    "start": "2026-12-16T15:05:26.472731204-05:00",
+    "end": "2026-12-17T03:05:26.472731204-05:00"
   },
   "showtimes": [
     {
-      "show_time": "2026-12-16T10:15:00",
-      "movie": "Project Hail Mary",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "141382",
-      "presentation_slug": "project-hail-mary",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-16T10:30:00",
-      "movie": "Little Women (2019)",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "142918",
-      "presentation_slug": "sad-girl-cinema-club-little-women-2019",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-16T10:45:00",
-      "movie": "The Hunger Games: Sunrise on the Reaping",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "142915",
-      "presentation_slug": "the-hunger-games-sunrise-on-the-reaping",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-16T11:00:00",
-      "movie": "I Play Rocky",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "102478",
-      "presentation_slug": "i-play-rocky",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-16T11:15:00",
-      "movie": "The Hunger Games: Sunrise on the Reaping",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "142917",
-      "presentation_slug": "the-hunger-games-sunrise-on-the-reaping",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-16T11:30:00",
-      "movie": "Elsinore",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "142893",
-      "presentation_slug": "elsinore",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-16T11:30:00",
-      "movie": "Elsinore",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "102460",
-      "presentation_slug": "elsinore",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-16T11:30:00",
-      "movie": "Godzilla Minus Zero/Minus Color",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "142902",
-      "presentation_slug": "godzilla-minus-zero-minus-color",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-16T11:30:00",
-      "movie": "The Holiday 20th Anniversary",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "101130",
-      "presentation_slug": "the-holiday-20th-anniversary",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-16T11:45:00",
+      "show_time": "2026-12-16T15:15:00",
       "movie": "Behemoth!",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "142667",
+      "session_id": "142664",
       "presentation_slug": "behemoth",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-16T11:45:00",
+      "show_time": "2026-12-16T15:15:00",
+      "movie": "Josephine",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142901",
+      "presentation_slug": "josephine",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T15:15:00",
+      "movie": "The Holiday 20th Anniversary",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102516",
+      "presentation_slug": "the-holiday-20th-anniversary",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T15:15:00",
+      "movie": "The Spiral",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102581",
+      "presentation_slug": "the-spiral",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T15:30:00",
+      "movie": "Behemoth!",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102462",
+      "presentation_slug": "behemoth",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T15:30:00",
+      "movie": "The Hunger Games: Sunrise on the Reaping",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142904",
+      "presentation_slug": "the-hunger-games-sunrise-on-the-reaping",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T15:30:00",
+      "movie": "Violent Night 2",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102492",
+      "presentation_slug": "violent-night-2",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T15:45:00",
+      "movie": "Club Kid",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102456",
+      "presentation_slug": "club-kid",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T15:45:00",
+      "movie": "Focker In-Law",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102484",
+      "presentation_slug": "focker-in-law",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T15:45:00",
+      "movie": "Focker In-Law",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142894",
+      "presentation_slug": "focker-in-law",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T15:45:00",
+      "movie": "Violent Night 2",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142909",
+      "presentation_slug": "violent-night-2",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T16:00:00",
+      "movie": "Club Kid",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142898",
+      "presentation_slug": "club-kid",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T16:00:00",
+      "movie": "Paper Tiger",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102490",
+      "presentation_slug": "paper-tiger",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T18:00:00",
+      "movie": "Minotaur",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142896",
+      "presentation_slug": "minotaur",
+      "open_caption": true
+    },
+    {
+      "show_time": "2026-12-16T18:15:00",
       "movie": "Hexed",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "142905",
+      "session_id": "142907",
       "presentation_slug": "hexed",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-16T11:45:00",
+      "show_time": "2026-12-16T18:15:00",
+      "movie": "The Hunger Games: Sunrise on the Reaping",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102474",
+      "presentation_slug": "the-hunger-games-sunrise-on-the-reaping",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T18:15:00",
+      "movie": "The Spiral",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102482",
+      "presentation_slug": "the-spiral",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T18:30:00",
+      "movie": "Elf",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "140406",
+      "presentation_slug": "movie-party-elf-movie-party-sing-along",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T18:30:00",
+      "movie": "Violent Night 2",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102494",
+      "presentation_slug": "violent-night-2",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T18:45:00",
+      "movie": "Behemoth!",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102466",
+      "presentation_slug": "behemoth",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T18:45:00",
+      "movie": "Focker In-Law",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102486",
+      "presentation_slug": "focker-in-law",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T18:45:00",
+      "movie": "The Holiday 20th Anniversary",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "141392",
+      "presentation_slug": "the-holiday-20th-anniversary",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T18:45:00",
+      "movie": "The Hunger Games: Sunrise on the Reaping",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142900",
+      "presentation_slug": "the-hunger-games-sunrise-on-the-reaping",
+      "open_caption": true
+    },
+    {
+      "show_time": "2026-12-16T19:00:00",
+      "movie": "Dune: Part Three",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142662",
+      "presentation_slug": "advance-screening-dune-part-three-70mm-insider-screening",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T19:00:00",
+      "movie": "Club Kid",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102457",
+      "presentation_slug": "club-kid",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T19:00:00",
+      "movie": "Focker In-Law",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142890",
+      "presentation_slug": "focker-in-law",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T19:00:00",
+      "movie": "National Lampoon's Christmas Vacation",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "99857",
+      "presentation_slug": "movie-party-national-lampoons-christmas-vacation",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T19:15:00",
+      "movie": "Behemoth!",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142665",
+      "presentation_slug": "behemoth",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T19:15:00",
+      "movie": "Paper Tiger",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102488",
+      "presentation_slug": "paper-tiger",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T19:15:00",
+      "movie": "Violent Night 2",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142908",
+      "presentation_slug": "violent-night-2",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T19:15:00",
+      "movie": "Birth",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "99858",
+      "presentation_slug": "weird-wednesday-birth",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T19:30:00",
+      "movie": "Club Kid",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142914",
+      "presentation_slug": "club-kid",
+      "open_caption": true
+    },
+    {
+      "show_time": "2026-12-16T21:15:00",
+      "movie": "Hexed",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142911",
+      "presentation_slug": "hexed",
+      "open_caption": true
+    },
+    {
+      "show_time": "2026-12-16T21:30:00",
       "movie": "Ray Gunn",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "102479",
+      "session_id": "102481",
       "presentation_slug": "ray-gunn",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-16T11:45:00",
+      "show_time": "2026-12-16T21:30:00",
+      "movie": "The Hunger Games: Sunrise on the Reaping",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142916",
+      "presentation_slug": "the-hunger-games-sunrise-on-the-reaping",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T21:30:00",
+      "movie": "Violent Night 2",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102493",
+      "presentation_slug": "violent-night-2",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T21:30:00",
+      "movie": "Back to the Beach",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "140420",
+      "presentation_slug": "weird-wednesday-back-to-the-beach",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T21:45:00",
+      "movie": "Elsinore",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142913",
+      "presentation_slug": "elsinore",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T21:45:00",
+      "movie": "Focker In-Law",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102485",
+      "presentation_slug": "focker-in-law",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T21:45:00",
+      "movie": "Godzilla Minus Zero/Minus Color",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102517",
+      "presentation_slug": "godzilla-minus-zero-minus-color",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T22:00:00",
+      "movie": "Behemoth!",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102579",
+      "presentation_slug": "behemoth",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T22:00:00",
+      "movie": "Focker In-Law",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142891",
+      "presentation_slug": "focker-in-law",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T22:00:00",
+      "movie": "Spider-Man \"Brand New\" Brand New Day",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102467",
+      "presentation_slug": "spider-man-brand-new-brand-new-day",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T22:15:00",
+      "movie": "Behemoth!",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142666",
+      "presentation_slug": "behemoth",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T22:15:00",
+      "movie": "Club Kid",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102458",
+      "presentation_slug": "club-kid",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T22:15:00",
+      "movie": "The Holiday 20th Anniversary",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102471",
+      "presentation_slug": "the-holiday-20th-anniversary",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T22:15:00",
+      "movie": "The Hunger Games: Sunrise on the Reaping",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102475",
+      "presentation_slug": "the-hunger-games-sunrise-on-the-reaping",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T22:30:00",
+      "movie": "Dune: Part Three",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142663",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T22:30:00",
+      "movie": "Elsinore",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102465",
+      "presentation_slug": "elsinore",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T22:30:00",
       "movie": "The Spiral",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "102580",
+      "session_id": "102489",
+      "presentation_slug": "the-spiral",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T22:30:00",
+      "movie": "Violent Night 2",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142912",
+      "presentation_slug": "violent-night-2",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T22:45:00",
+      "movie": "Club Kid",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142903",
+      "presentation_slug": "club-kid",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-16T22:45:00",
+      "movie": "The Spiral",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142919",
       "presentation_slug": "the-spiral",
       "open_caption": false
     }
