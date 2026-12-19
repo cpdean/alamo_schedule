@@ -1,664 +1,772 @@
 {
   "time_range": {
-    "start": "2026-12-18T11:32:03.436782281-05:00",
-    "end": "2026-12-18T23:32:03.436782281-05:00"
+    "start": "2026-12-19T10:38:21.187843063-05:00",
+    "end": "2026-12-19T22:38:21.187843063-05:00"
   },
   "showtimes": [
     {
-      "show_time": "2026-12-18T11:45:00",
-      "movie": "Dune: Part Three",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143305",
-      "presentation_slug": "dune-part-three",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T12:00:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "102641",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T12:00:00",
-      "movie": "Dune: Part Three",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143182",
-      "presentation_slug": "dune-part-three",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T12:15:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143091",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T12:30:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "99505",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T12:30:00",
-      "movie": "Club Kid",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143166",
-      "presentation_slug": "club-kid",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T12:30:00",
-      "movie": "Club Kid",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "102807",
-      "presentation_slug": "club-kid",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T12:45:00",
+      "show_time": "2026-12-19T10:45:00",
       "movie": "Behemoth!",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143335",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102831",
       "presentation_slug": "behemoth",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T12:45:00",
+      "show_time": "2026-12-19T10:45:00",
+      "movie": "Dune: Part Three",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143287",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T11:00:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "95138",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T11:00:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143099",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T11:15:00",
+      "movie": "Dune: Part Three",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102847",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T11:15:00",
+      "movie": "The Hunger Games: Sunrise on the Reaping",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143360",
+      "presentation_slug": "the-hunger-games-sunrise-on-the-reaping",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T11:30:00",
+      "movie": "Dune: Part Three",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "99526",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T11:30:00",
+      "movie": "Dune: Part Three",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "134357",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T11:45:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143308",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T12:00:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102648",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T12:00:00",
+      "movie": "Dune: Part Three",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143200",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T12:15:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143096",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T12:30:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "99516",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T12:30:00",
+      "movie": "Club Kid",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102829",
+      "presentation_slug": "club-kid",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T12:30:00",
+      "movie": "Club Kid",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143191",
+      "presentation_slug": "club-kid",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T12:45:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142648",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": true
+    },
+    {
+      "show_time": "2026-12-19T12:45:00",
+      "movie": "Behemoth!",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143338",
+      "presentation_slug": "behemoth",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T12:45:00",
       "movie": "Paper Tiger",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "102802",
+      "session_id": "102833",
       "presentation_slug": "paper-tiger",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T13:00:00",
+      "show_time": "2026-12-19T13:00:00",
+      "movie": "Dune: Part Three",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "99520",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T13:15:00",
       "movie": "Avengers: Doomsday",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "142644",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102844",
       "presentation_slug": "avengers-doomsday",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T13:00:00",
+      "show_time": "2026-12-19T13:30:00",
       "movie": "Dune: Part Three",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "99514",
+      "session_id": "102652",
       "presentation_slug": "dune-part-three",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T13:30:00",
+      "show_time": "2026-12-19T13:30:00",
       "movie": "Dune: Part Three",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "140136",
+      "session_id": "140140",
       "presentation_slug": "dune-part-three",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T13:45:00",
+      "show_time": "2026-12-19T13:45:00",
+      "movie": "Focker In-Law",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102842",
+      "presentation_slug": "focker-in-law",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T14:00:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "134356",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T14:00:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102816",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T14:15:00",
       "movie": "Behemoth!",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "102799",
+      "session_id": "102835",
       "presentation_slug": "behemoth",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T14:00:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "134126",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T14:00:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "102791",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T14:00:00",
+      "show_time": "2026-12-19T14:15:00",
       "movie": "The Hunger Games: Sunrise on the Reaping",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "102796",
+      "session_id": "102841",
       "presentation_slug": "the-hunger-games-sunrise-on-the-reaping",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T14:30:00",
+      "show_time": "2026-12-19T14:30:00",
       "movie": "Dune: Part Three",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "143172",
+      "session_id": "143288",
       "presentation_slug": "dune-part-three",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T14:30:00",
+      "show_time": "2026-12-19T15:00:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143100",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T15:00:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "95139",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T15:00:00",
       "movie": "Dune: Part Three",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "102643",
+      "session_id": "102848",
       "presentation_slug": "dune-part-three",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T15:00:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143088",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T15:00:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "95130",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T15:00:00",
+      "show_time": "2026-12-19T15:00:00",
       "movie": "The Hunger Games: Sunrise on the Reaping",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "143176",
+      "session_id": "143361",
       "presentation_slug": "the-hunger-games-sunrise-on-the-reaping",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T15:15:00",
+      "show_time": "2026-12-19T15:15:00",
       "movie": "Dune: Part Three",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "134195",
+      "session_id": "134355",
       "presentation_slug": "dune-part-three",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T15:30:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143303",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T15:30:00",
+      "show_time": "2026-12-19T15:30:00",
       "movie": "Club Kid",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "143167",
+      "session_id": "143190",
       "presentation_slug": "club-kid",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T15:30:00",
+      "show_time": "2026-12-19T15:30:00",
       "movie": "Dune: Part Three",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "99509",
+      "session_id": "99525",
       "presentation_slug": "dune-part-three",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T15:45:00",
+      "show_time": "2026-12-19T15:30:00",
+      "movie": "Dune: Part Three",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143310",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T15:45:00",
       "movie": "Club Kid",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "102809",
+      "session_id": "102827",
       "presentation_slug": "club-kid",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T15:45:00",
+      "show_time": "2026-12-19T15:45:00",
       "movie": "Dune: Part Three",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "143181",
+      "session_id": "143201",
       "presentation_slug": "dune-part-three",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T16:00:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "102640",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T16:00:00",
+      "show_time": "2026-12-19T16:00:00",
       "movie": "Avengers: Doomsday",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "143090",
+      "session_id": "143097",
       "presentation_slug": "avengers-doomsday",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T16:15:00",
+      "show_time": "2026-12-19T16:00:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102649",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T16:15:00",
       "movie": "Behemoth!",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "143336",
+      "session_id": "143337",
       "presentation_slug": "behemoth",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T16:15:00",
+      "show_time": "2026-12-19T16:15:00",
       "movie": "Dune: Part Three",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "102804",
+      "session_id": "102834",
       "presentation_slug": "dune-part-three",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T16:30:00",
+      "show_time": "2026-12-19T16:30:00",
       "movie": "Avengers: Doomsday",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "99504",
+      "session_id": "99517",
       "presentation_slug": "avengers-doomsday",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T17:00:00",
+      "show_time": "2026-12-19T16:45:00",
       "movie": "Avengers: Doomsday",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "142643",
+      "session_id": "142647",
       "presentation_slug": "avengers-doomsday",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T17:00:00",
+      "show_time": "2026-12-19T16:45:00",
       "movie": "Dune: Part Three",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "99513",
+      "session_id": "102825",
       "presentation_slug": "dune-part-three",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T17:15:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "102800",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T17:30:00",
-      "movie": "Dune: Part Three",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "140133",
-      "presentation_slug": "dress-up-screening-dune-part-three",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T17:30:00",
+      "show_time": "2026-12-19T17:00:00",
       "movie": "Dune: Part Three",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "102811",
+      "session_id": "99521",
       "presentation_slug": "dune-part-three",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T18:00:00",
+      "show_time": "2026-12-19T17:15:00",
       "movie": "Avengers: Doomsday",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "102792",
+      "session_id": "102845",
       "presentation_slug": "avengers-doomsday",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T18:00:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "134127",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T18:15:00",
+      "show_time": "2026-12-19T17:30:00",
       "movie": "Dune: Part Three",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143171",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102653",
       "presentation_slug": "dune-part-three",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T18:30:00",
-      "movie": "Club Kid",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143168",
-      "presentation_slug": "club-kid",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T18:45:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143087",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T18:45:00",
-      "movie": "The Hunger Games: Sunrise on the Reaping",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143175",
-      "presentation_slug": "the-hunger-games-sunrise-on-the-reaping",
-      "open_caption": true
-    },
-    {
-      "show_time": "2026-12-18T19:00:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "95133",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T19:00:00",
-      "movie": "Club Kid",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "102808",
-      "presentation_slug": "club-kid",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T19:00:00",
+      "show_time": "2026-12-19T17:30:00",
       "movie": "Dune: Part Three",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "134196",
+      "session_id": "140141",
       "presentation_slug": "dune-part-three",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T19:15:00",
+      "show_time": "2026-12-19T17:45:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102836",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T18:00:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "134354",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T18:00:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102815",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T18:15:00",
       "movie": "Dune: Part Three",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "143304",
+      "session_id": "143289",
       "presentation_slug": "dune-part-three",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T19:15:00",
+      "show_time": "2026-12-19T18:15:00",
       "movie": "The Hunger Games: Sunrise on the Reaping",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "102795",
+      "session_id": "102822",
       "presentation_slug": "the-hunger-games-sunrise-on-the-reaping",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T19:30:00",
+      "show_time": "2026-12-19T18:30:00",
+      "movie": "Club Kid",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143193",
+      "presentation_slug": "club-kid",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T18:45:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143101",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T18:45:00",
+      "movie": "Dune: Part Three",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102849",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T18:45:00",
+      "movie": "The Hunger Games: Sunrise on the Reaping",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143362",
+      "presentation_slug": "the-hunger-games-sunrise-on-the-reaping",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T19:00:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "95136",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T19:00:00",
+      "movie": "Club Kid",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102828",
+      "presentation_slug": "club-kid",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T19:00:00",
+      "movie": "Dune: Part Three",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "134353",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T19:15:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143311",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T19:30:00",
       "movie": "Behemoth!",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "143162",
+      "session_id": "143339",
       "presentation_slug": "behemoth",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T19:30:00",
-      "movie": "Dune: Part Three",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "99510",
-      "presentation_slug": "dress-up-screening-dune-part-three",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T19:30:00",
+      "show_time": "2026-12-19T19:30:00",
       "movie": "Dune: Part Three",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "143180",
+      "session_id": "143202",
       "presentation_slug": "dune-part-three",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T20:00:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143093",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T20:00:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "102642",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T20:15:00",
+      "show_time": "2026-12-19T19:30:00",
       "movie": "Dune: Part Three",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "102805",
+      "session_id": "99524",
       "presentation_slug": "dune-part-three",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T20:30:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "99503",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T21:00:00",
+      "show_time": "2026-12-19T20:00:00",
       "movie": "Avengers: Doomsday",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "142642",
+      "session_id": "143098",
       "presentation_slug": "avengers-doomsday",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T21:00:00",
+      "show_time": "2026-12-19T20:00:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102647",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T20:15:00",
       "movie": "Dune: Part Three",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "99512",
+      "session_id": "102838",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T20:30:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "99518",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T20:45:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142646",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T20:45:00",
+      "movie": "Dune: Part Three",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102824",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T21:00:00",
+      "movie": "Dune: Part Three",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "99522",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T21:15:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102846",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T21:30:00",
+      "movie": "Dune: Part Three",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102654",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T21:30:00",
+      "movie": "Dune: Part Three",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "140142",
       "presentation_slug": "dune-part-three",
       "open_caption": true
     },
     {
-      "show_time": "2026-12-18T21:15:00",
+      "show_time": "2026-12-19T21:45:00",
       "movie": "Avengers: Doomsday",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "102801",
+      "session_id": "102837",
       "presentation_slug": "avengers-doomsday",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T21:30:00",
-      "movie": "Dune: Part Three",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "102812",
-      "presentation_slug": "dune-part-three",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T21:30:00",
-      "movie": "Dune: Part Three",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "140138",
-      "presentation_slug": "dune-part-three",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T21:45:00",
+      "show_time": "2026-12-19T21:45:00",
       "movie": "Club Kid",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "143170",
-      "presentation_slug": "club-kid",
-      "open_caption": true
-    },
-    {
-      "show_time": "2026-12-18T22:00:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "134129",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T22:00:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "102793",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T22:00:00",
-      "movie": "Dune: Part Three",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143284",
-      "presentation_slug": "dune-part-three",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T22:15:00",
-      "movie": "Club Kid",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "102810",
+      "session_id": "143198",
       "presentation_slug": "club-kid",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T22:30:00",
+      "show_time": "2026-12-19T22:00:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "134360",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T22:00:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102817",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T22:00:00",
       "movie": "Dune: Part Three",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "134197",
+      "session_id": "143285",
       "presentation_slug": "dune-part-three",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T22:30:00",
+      "show_time": "2026-12-19T22:15:00",
+      "movie": "Club Kid",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102826",
+      "presentation_slug": "club-kid",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T22:15:00",
       "movie": "The Hunger Games: Sunrise on the Reaping",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143357",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102839",
       "presentation_slug": "the-hunger-games-sunrise-on-the-reaping",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-18T22:30:00",
+      "show_time": "2026-12-19T22:30:00",
+      "movie": "Dune: Part Three",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "134359",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T22:30:00",
+      "movie": "Dune: Part Three",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102850",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-19T22:30:00",
       "movie": "The Hunger Games: Sunrise on the Reaping",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "102797",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143358",
       "presentation_slug": "the-hunger-games-sunrise-on-the-reaping",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T22:45:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143094",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T22:45:00",
-      "movie": "Dune: Part Three",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143318",
-      "presentation_slug": "dune-part-three",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T23:00:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "95134",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T23:00:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143307",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-18T23:30:00",
-      "movie": "Dune: Part Three",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "99511",
-      "presentation_slug": "dune-part-three",
       "open_caption": false
     }
   ]
