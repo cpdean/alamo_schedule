@@ -1,511 +1,745 @@
 {
   "time_range": {
-    "start": "2026-12-24T12:29:32.131290546-05:00",
-    "end": "2026-12-25T00:29:32.131290546-05:00"
+    "start": "2026-12-25T12:26:12.680938250-05:00",
+    "end": "2026-12-26T00:26:12.680938250-05:00"
   },
   "showtimes": [
     {
-      "show_time": "2026-12-24T12:30:00",
+      "show_time": "2026-12-25T12:30:00",
       "movie": "Avengers: Doomsday",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "143450",
+      "session_id": "143467",
       "presentation_slug": "avengers-doomsday",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-24T13:00:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143456",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T13:00:00",
-      "movie": "The Debut",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "142929",
-      "presentation_slug": "the-debut",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T13:15:00",
+      "show_time": "2026-12-25T12:30:00",
       "movie": "Mr. Irrelevant",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "142586",
+      "session_id": "142590",
       "presentation_slug": "mr-irrelevant",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-24T13:15:00",
-      "movie": "The Angry Birds Movie 3",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "101765",
-      "presentation_slug": "the-angry-birds-movie-3",
+      "show_time": "2026-12-25T12:45:00",
+      "movie": "Werwulf",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "141860",
+      "presentation_slug": "werwulf",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-24T13:30:00",
+      "show_time": "2026-12-25T13:15:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143475",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T13:15:00",
       "movie": "The Debut",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "102183",
+      "session_id": "102187",
       "presentation_slug": "the-debut",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-24T13:45:00",
+      "show_time": "2026-12-25T13:15:00",
+      "movie": "Werwulf",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "101345",
+      "presentation_slug": "werwulf",
+      "open_caption": true
+    },
+    {
+      "show_time": "2026-12-25T13:30:00",
+      "movie": "Dune: Part Three",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "103108",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T13:45:00",
       "movie": "Avengers: Doomsday",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "143447",
+      "session_id": "143006",
       "presentation_slug": "avengers-doomsday",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-24T14:00:00",
+      "show_time": "2026-12-25T13:45:00",
       "movie": "Avengers: Doomsday",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "101337",
+      "session_id": "103089",
       "presentation_slug": "avengers-doomsday",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-24T14:00:00",
+      "show_time": "2026-12-25T14:00:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "141859",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T14:00:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "103096",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T14:00:00",
+      "movie": "The Debut",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "103104",
+      "presentation_slug": "the-debut",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T14:15:00",
+      "movie": "Dune: Part Three",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "101342",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T14:15:00",
       "movie": "The Hunger Games: Sunrise on the Reaping",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "143453",
+      "session_id": "143471",
       "presentation_slug": "the-hunger-games-sunrise-on-the-reaping",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-24T14:15:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "134245",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T14:15:00",
+      "show_time": "2026-12-25T14:45:00",
       "movie": "Avengers: Doomsday",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "103268",
+      "session_id": "101339",
       "presentation_slug": "avengers-doomsday",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-24T14:30:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "103258",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T14:30:00",
+      "show_time": "2026-12-25T14:45:00",
       "movie": "Dune: Part Three",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "101333",
+      "session_id": "103093",
       "presentation_slug": "dune-part-three",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-24T14:45:00",
-      "movie": "Club Kid",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "103261",
-      "presentation_slug": "club-kid",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T15:00:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "102682",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T15:00:00",
-      "movie": "Dune: Part Three",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "103267",
-      "presentation_slug": "dune-part-three",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T15:00:00",
-      "movie": "The Angry Birds Movie 3",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "142487",
-      "presentation_slug": "the-angry-birds-movie-3",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T15:00:00",
-      "movie": "Werwulf",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "142927",
-      "presentation_slug": "werwulf",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T15:15:00",
-      "movie": "Dune: Part Three",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "136077",
-      "presentation_slug": "dune-part-three",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T15:15:00",
+      "show_time": "2026-12-25T14:45:00",
       "movie": "Mr. Irrelevant",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "102110",
+      "session_id": "102113",
       "presentation_slug": "mr-irrelevant",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-24T15:30:00",
-      "movie": "Dune: Part Three",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "102685",
-      "presentation_slug": "dune-part-three",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T15:30:00",
+      "show_time": "2026-12-25T15:00:00",
       "movie": "Jumanji: Open World",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "101331",
+      "session_id": "101343",
       "presentation_slug": "jumanji-open-world",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-24T15:30:00",
-      "movie": "Jumanji: Open World",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "142545",
-      "presentation_slug": "jumanji-open-world",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T15:45:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "103255",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T15:45:00",
-      "movie": "Dune: Part Three",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143460",
-      "presentation_slug": "dune-part-three",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T15:45:00",
-      "movie": "Werwulf",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "101329",
-      "presentation_slug": "werwulf",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T16:00:00",
-      "movie": "The Debut",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "142930",
-      "presentation_slug": "the-debut",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T16:15:00",
+      "show_time": "2026-12-25T15:00:00",
       "movie": "The Angry Birds Movie 3",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "101763",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142492",
       "presentation_slug": "the-angry-birds-movie-3",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-24T16:20:00",
-      "movie": "Mr. Irrelevant",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "142585",
-      "presentation_slug": "mr-irrelevant",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T16:30:00",
-      "movie": "Dune: Part Three",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143451",
-      "presentation_slug": "dune-part-three",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T16:30:00",
+      "show_time": "2026-12-25T15:00:00",
       "movie": "The Debut",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "102184",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "141816",
       "presentation_slug": "the-debut",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-24T17:00:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143457",
-      "presentation_slug": "avengers-doomsday",
+      "show_time": "2026-12-25T15:00:00",
+      "movie": "The Hunger Games: Sunrise on the Reaping",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "103100",
+      "presentation_slug": "the-hunger-games-sunrise-on-the-reaping",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-24T17:30:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143446",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T18:00:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "134242",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T18:00:00",
+      "show_time": "2026-12-25T15:15:00",
       "movie": "Avengers: Doomsday",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "101338",
+      "session_id": "103084",
       "presentation_slug": "avengers-doomsday",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-24T18:00:00",
-      "movie": "Club Kid",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "103262",
-      "presentation_slug": "club-kid",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T18:00:00",
-      "movie": "Club Kid",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "143454",
-      "presentation_slug": "club-kid",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T18:15:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "103259",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T18:15:00",
-      "movie": "The Angry Birds Movie 3",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "142486",
-      "presentation_slug": "the-angry-birds-movie-3",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T18:15:00",
-      "movie": "The Debut",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "102185",
-      "presentation_slug": "the-debut",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T18:30:00",
+      "show_time": "2026-12-25T15:15:00",
       "movie": "Dune: Part Three",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "101335",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "134251",
       "presentation_slug": "dune-part-three",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-24T18:30:00",
-      "movie": "Mr. Irrelevant",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "102111",
-      "presentation_slug": "mr-irrelevant",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T18:30:00",
-      "movie": "Werwulf",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "142928",
-      "presentation_slug": "werwulf",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T18:45:00",
-      "movie": "Jumanji: Open World",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "101332",
-      "presentation_slug": "jumanji-open-world",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T18:45:00",
-      "movie": "Jumanji: Open World",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "142546",
-      "presentation_slug": "jumanji-open-world",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T18:45:00",
-      "movie": "Werwulf",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "103265",
-      "presentation_slug": "werwulf",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T19:00:00",
-      "movie": "Avengers: Doomsday",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "102681",
-      "presentation_slug": "avengers-doomsday",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T19:00:00",
-      "movie": "Dune: Part Three",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "136078",
-      "presentation_slug": "dune-part-three",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T19:00:00",
-      "movie": "Werwulf",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "101327",
-      "presentation_slug": "werwulf-moonlight-screening-mandatory-bundle",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T19:15:00",
+      "show_time": "2026-12-25T15:15:00",
       "movie": "The Angry Birds Movie 3",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "101764",
+      "session_id": "101769",
       "presentation_slug": "the-angry-birds-movie-3",
       "open_caption": true
     },
     {
-      "show_time": "2026-12-24T19:15:00",
+      "show_time": "2026-12-25T15:30:00",
       "movie": "The Debut",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "142931",
+      "session_id": "141858",
       "presentation_slug": "the-debut",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-24T19:15:00",
-      "movie": "Werwulf",
-      "theater": "Downtown Brooklyn",
-      "cinema_id": "2101",
-      "session_id": "140248",
-      "presentation_slug": "werwulf-35mm-moonlight-screening-mandatory-bundle",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T19:30:00",
-      "movie": "Dune: Part Three",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "102686",
-      "presentation_slug": "dune-part-three",
-      "open_caption": false
-    },
-    {
-      "show_time": "2026-12-24T19:30:00",
+      "show_time": "2026-12-25T15:45:00",
       "movie": "Mr. Irrelevant",
       "theater": "Downtown Brooklyn",
       "cinema_id": "2101",
-      "session_id": "142584",
+      "session_id": "142587",
       "presentation_slug": "mr-irrelevant",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-24T19:30:00",
+      "show_time": "2026-12-25T16:00:00",
       "movie": "Werwulf",
-      "theater": "Lower Manhattan",
-      "cinema_id": "2103",
-      "session_id": "101328",
-      "presentation_slug": "werwulf-moonlight-screening-mandatory-bundle",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "141857",
+      "presentation_slug": "werwulf",
       "open_caption": false
     },
     {
-      "show_time": "2026-12-24T19:45:00",
+      "show_time": "2026-12-25T16:15:00",
+      "movie": "Jumanji: Open World",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "141856",
+      "presentation_slug": "jumanji-open-world",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T16:15:00",
+      "movie": "The Debut",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102188",
+      "presentation_slug": "the-debut",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T16:30:00",
+      "movie": "Dune: Part Three",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143468",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T16:30:00",
+      "movie": "Werwulf",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "101348",
+      "presentation_slug": "werwulf",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T17:00:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143476",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T17:00:00",
+      "movie": "Dune: Part Three",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "103105",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T17:15:00",
+      "movie": "The Debut",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "103109",
+      "presentation_slug": "the-debut",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T17:30:00",
       "movie": "Avengers: Doomsday",
       "theater": "Lower Manhattan",
       "cinema_id": "2103",
-      "session_id": "103256",
+      "session_id": "103087",
       "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T17:30:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143007",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T17:45:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "103098",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T18:00:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "141855",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T18:00:00",
+      "movie": "Dune: Part Three",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "101352",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T18:00:00",
+      "movie": "Mr. Irrelevant",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102112",
+      "presentation_slug": "mr-irrelevant",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T18:15:00",
+      "movie": "Jumanji: Open World",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "101346",
+      "presentation_slug": "jumanji-open-world",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T18:15:00",
+      "movie": "The Angry Birds Movie 3",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "101767",
+      "presentation_slug": "the-angry-birds-movie-3",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T18:15:00",
+      "movie": "The Angry Birds Movie 3",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142491",
+      "presentation_slug": "the-angry-birds-movie-3",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T18:15:00",
+      "movie": "Werwulf",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "140249",
+      "presentation_slug": "werwulf",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T18:30:00",
+      "movie": "Club Kid",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143472",
+      "presentation_slug": "club-kid",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T18:30:00",
+      "movie": "Dune: Part Three",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "103092",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T18:45:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "101353",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T18:45:00",
+      "movie": "The Debut",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "141868",
+      "presentation_slug": "the-debut",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T19:00:00",
+      "movie": "Club Kid",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "103101",
+      "presentation_slug": "club-kid",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T19:00:00",
+      "movie": "Dune: Part Three",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "134250",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T19:00:00",
+      "movie": "Mr. Irrelevant",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142588",
+      "presentation_slug": "mr-irrelevant",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T19:15:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "103086",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T19:15:00",
+      "movie": "The Debut",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102190",
+      "presentation_slug": "the-debut",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T19:15:00",
+      "movie": "Werwulf",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "141867",
+      "presentation_slug": "werwulf",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T19:30:00",
+      "movie": "Jumanji: Open World",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "141866",
+      "presentation_slug": "jumanji-open-world",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T19:45:00",
+      "movie": "Werwulf",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "101350",
+      "presentation_slug": "werwulf",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T20:15:00",
+      "movie": "Dune: Part Three",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143469",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T20:15:00",
+      "movie": "Werwulf",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "103107",
+      "presentation_slug": "werwulf",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T20:45:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143477",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T20:45:00",
+      "movie": "Werwulf",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "103106",
+      "presentation_slug": "werwulf",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T21:00:00",
+      "movie": "The Angry Birds Movie 3",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142490",
+      "presentation_slug": "the-angry-birds-movie-3",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T21:15:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "103088",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T21:15:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143008",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T21:15:00",
+      "movie": "Mr. Irrelevant",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102115",
+      "presentation_slug": "mr-irrelevant",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T21:15:00",
+      "movie": "The Angry Birds Movie 3",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "101768",
+      "presentation_slug": "the-angry-birds-movie-3",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T21:30:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "103097",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T21:30:00",
+      "movie": "Jumanji: Open World",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "101347",
+      "presentation_slug": "jumanji-open-world",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T21:30:00",
+      "movie": "Werwulf",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "140250",
+      "presentation_slug": "werwulf",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T21:45:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "141863",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T21:45:00",
+      "movie": "Club Kid",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "143473",
+      "presentation_slug": "club-kid",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T21:45:00",
+      "movie": "Dune: Part Three",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "101351",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T22:00:00",
+      "movie": "Werwulf",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "141864",
+      "presentation_slug": "werwulf",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T22:15:00",
+      "movie": "Dune: Part Three",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "103094",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T22:15:00",
+      "movie": "Mr. Irrelevant",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "142589",
+      "presentation_slug": "mr-irrelevant",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T22:15:00",
+      "movie": "The Debut",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "102189",
+      "presentation_slug": "the-debut",
+      "open_caption": true
+    },
+    {
+      "show_time": "2026-12-25T22:15:00",
+      "movie": "The Debut",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "141865",
+      "presentation_slug": "the-debut",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T22:30:00",
+      "movie": "Club Kid",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "103102",
+      "presentation_slug": "club-kid",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T22:30:00",
+      "movie": "Dune: Part Three",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "136079",
+      "presentation_slug": "dune-part-three",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T22:45:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "101354",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T22:45:00",
+      "movie": "Jumanji: Open World",
+      "theater": "Downtown Brooklyn",
+      "cinema_id": "2101",
+      "session_id": "141869",
+      "presentation_slug": "jumanji-open-world",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T23:00:00",
+      "movie": "Avengers: Doomsday",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "103085",
+      "presentation_slug": "avengers-doomsday",
+      "open_caption": false
+    },
+    {
+      "show_time": "2026-12-25T23:00:00",
+      "movie": "Werwulf",
+      "theater": "Lower Manhattan",
+      "cinema_id": "2103",
+      "session_id": "101349",
+      "presentation_slug": "werwulf",
       "open_caption": false
     }
   ]
